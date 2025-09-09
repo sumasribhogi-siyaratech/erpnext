@@ -1,0 +1,37 @@
+{
+ "app": "erpnext",
+ "charts": [],
+ "content": "[{\"id\":\"mpMfFPCkPk\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Safety</span>\",\"col\":12}},{\"id\":\"2pXxTD4F-r\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Mixed Chart\",\"col\":12}}]",
+ "creation": "2025-08-29 17:43:19.776780",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Mixed Chart",
+   "label": "Mixed Chart"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "unhide",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Safety",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2025-08-29 18:33:43.056534",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Safety",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 23.0,
+ "shortcuts": [],
+ "title": "Safety",
+ "type": "Workspace"
+}

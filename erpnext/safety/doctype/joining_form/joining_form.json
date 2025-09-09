@@ -1,0 +1,207 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-09 14:33:07.720055",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "universal_id_no",
+  "photo",
+  "contractor",
+  "first_name",
+  "last_name",
+  "gender",
+  "date_of_birth",
+  "age",
+  "present_address",
+  "present_address_state",
+  "present_address_district",
+  "present_address_pin",
+  "permanent_address",
+  "permanent_address_state",
+  "permanent_address_district",
+  "permanent_address_pin",
+  "aadhar_card_number",
+  "mobile_number",
+  "emergency_contact_number",
+  "company_mail_id",
+  "work_start_date",
+  "position_title",
+  "employees_section",
+  "safety_equipment_given_by_company",
+  "sign_of_the_applicant",
+  "is_the_person_attended_the_induction_training",
+  "induction_given_by",
+  "sign"
+ ],
+ "fields": [
+  {
+   "fieldname": "universal_id_no",
+   "fieldtype": "Data",
+   "label": "Universal ID No"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "contractor",
+   "fieldtype": "Data",
+   "label": "Contractor"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "present_address",
+   "fieldtype": "Small Text",
+   "label": "Present Address"
+  },
+  {
+   "fieldname": "present_address_state",
+   "fieldtype": "Data",
+   "label": "Present Address State"
+  },
+  {
+   "fieldname": "present_address_district",
+   "fieldtype": "Data",
+   "label": "Present Address District"
+  },
+  {
+   "fieldname": "present_address_pin",
+   "fieldtype": "Data",
+   "label": "Present Address Pin"
+  },
+  {
+   "fieldname": "permanent_address",
+   "fieldtype": "Small Text",
+   "label": "Permanent Address"
+  },
+  {
+   "fieldname": "permanent_address_state",
+   "fieldtype": "Data",
+   "label": "Permanent Address State"
+  },
+  {
+   "fieldname": "permanent_address_district",
+   "fieldtype": "Data",
+   "label": "Permanent Address District"
+  },
+  {
+   "fieldname": "permanent_address_pin",
+   "fieldtype": "Data",
+   "label": "Permanent Address Pin"
+  },
+  {
+   "fieldname": "aadhar_card_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Card Number"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "emergency_contact_number",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Number"
+  },
+  {
+   "fieldname": "company_mail_id",
+   "fieldtype": "Data",
+   "label": "Company Mail ID"
+  },
+  {
+   "fieldname": "work_start_date",
+   "fieldtype": "Date",
+   "label": "Work Start Date"
+  },
+  {
+   "fieldname": "position_title",
+   "fieldtype": "Data",
+   "label": "Position Title"
+  },
+  {
+   "fieldname": "employees_section",
+   "fieldtype": "Data",
+   "label": "Employee's Section"
+  },
+  {
+   "fieldname": "safety_equipment_given_by_company",
+   "fieldtype": "Data",
+   "label": "Safety Equipment Given by Company"
+  },
+  {
+   "fieldname": "sign_of_the_applicant",
+   "fieldtype": "Signature",
+   "label": "Sign of the Applicant"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_the_person_attended_the_induction_training",
+   "fieldtype": "Check",
+   "label": " Is the person attended the induction training"
+  },
+  {
+   "fieldname": "induction_given_by",
+   "fieldtype": "Data",
+   "label": "Induction Given by"
+  },
+  {
+   "fieldname": "sign",
+   "fieldtype": "Signature",
+   "label": "Sign"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-09 14:45:00.165332",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Joining Form",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

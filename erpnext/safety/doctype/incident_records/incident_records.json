@@ -1,0 +1,225 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-05 17:45:03.341632",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "name_of_site",
+  "name_of_the_safety_member",
+  "contact_number_of_safety_member",
+  "project_name",
+  "date_and_time_of_incident",
+  "name_of_injured_person",
+  "age",
+  "gender",
+  "id_number",
+  "designation",
+  "area",
+  "accident_description",
+  "evidence_photo",
+  "nature_of_injury",
+  "body_part_injured",
+  "type_of_injury",
+  "nature_of_work",
+  "witness",
+  "root_cause_of_incident",
+  "investigation_findings",
+  "corrective_action_taken",
+  "preventive_action_suggested",
+  "date_of_resuming_duty",
+  "man_days_lost",
+  "incident_type",
+  "investigation_team",
+  "report_prepared_by",
+  "date_of_report",
+  "designation_of_reporter"
+ ],
+ "fields": [
+  {
+   "fieldname": "accident_description",
+   "fieldtype": "Small Text",
+   "label": "Accident Description"
+  },
+  {
+   "fieldname": "name_of_injured_person",
+   "fieldtype": "Data",
+   "label": "Name of Injured Person"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale"
+  },
+  {
+   "fieldname": "id_number",
+   "fieldtype": "Data",
+   "label": "ID Number"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "type_of_injury",
+   "fieldtype": "Data",
+   "label": "Type of Injury"
+  },
+  {
+   "fieldname": "date_of_resuming_duty",
+   "fieldtype": "Date",
+   "label": "Date of Resuming Duty"
+  },
+  {
+   "fieldname": "man_days_lost",
+   "fieldtype": "Int",
+   "label": "Man Days Lost"
+  },
+  {
+   "fieldname": "incident_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Incident Type",
+   "options": "Near Miss\nAccident"
+  },
+  {
+   "fieldname": "name_of_the_safety_member",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Name of the Safety Member"
+  },
+  {
+   "fieldname": "contact_number_of_safety_member",
+   "fieldtype": "Data",
+   "label": "Contact Number of Safety Member"
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name"
+  },
+  {
+   "fieldname": "date_and_time_of_incident",
+   "fieldtype": "Datetime",
+   "label": "Date and Time of Incident"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "label": "Area"
+  },
+  {
+   "fieldname": "evidence_photo",
+   "fieldtype": "Attach",
+   "label": "Evidence Photo"
+  },
+  {
+   "fieldname": "nature_of_injury",
+   "fieldtype": "Select",
+   "label": "Nature of injury",
+   "options": "Minor\nMajor\nFatal\nTemporary Disability\nPermanent Disability\nIllness\nNear Miss"
+  },
+  {
+   "fieldname": "body_part_injured",
+   "fieldtype": "Data",
+   "label": "Body part injured"
+  },
+  {
+   "fieldname": "witness",
+   "fieldtype": "Data",
+   "label": "Witness"
+  },
+  {
+   "fieldname": "root_cause_of_incident",
+   "fieldtype": "Data",
+   "label": "Root cause of incident"
+  },
+  {
+   "fieldname": "nature_of_work",
+   "fieldtype": "Data",
+   "label": "Nature of work"
+  },
+  {
+   "fieldname": "investigation_findings",
+   "fieldtype": "Data",
+   "label": "Investigation Findings"
+  },
+  {
+   "fieldname": "corrective_action_taken",
+   "fieldtype": "Data",
+   "label": "Corrective action taken"
+  },
+  {
+   "fieldname": "preventive_action_suggested",
+   "fieldtype": "Data",
+   "label": "Preventive action suggested"
+  },
+  {
+   "fieldname": "investigation_team",
+   "fieldtype": "Data",
+   "label": "Investigation Team"
+  },
+  {
+   "fieldname": "report_prepared_by",
+   "fieldtype": "Data",
+   "label": "Report prepared by"
+  },
+  {
+   "fieldname": "date_of_report",
+   "fieldtype": "Date",
+   "label": "Date of report"
+  },
+  {
+   "fieldname": "designation_of_reporter",
+   "fieldtype": "Data",
+   "label": "Designation of reporter"
+  },
+  {
+   "fieldname": "name_of_site",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Name of Site"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-08 18:33:32.079313",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Incident Records",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "name_of_site"
+}

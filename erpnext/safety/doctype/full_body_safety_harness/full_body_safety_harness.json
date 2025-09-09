@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-09 16:19:09.135104",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "identification_number",
+  "manufacturer",
+  "date_of_equipment_placed_in_service",
+  "harness_webbing_and_leather",
+  "all_stitching",
+  "d_rings_and_buckles",
+  "snap_hook_safety_latch",
+  "rivets_and_eyelets",
+  "lanyard_condition",
+  "body_pad",
+  "remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "identification_number",
+   "fieldtype": "Data",
+   "label": "Identification Number"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "date_of_equipment_placed_in_service",
+   "fieldtype": "Date",
+   "label": "Date of Equipment Placed in Service"
+  },
+  {
+   "fieldname": "harness_webbing_and_leather",
+   "fieldtype": "Select",
+   "label": "Harness Webbing and Leather",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "all_stitching",
+   "fieldtype": "Select",
+   "label": "All Stitching",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "d_rings_and_buckles",
+   "fieldtype": "Select",
+   "label": "D Ring(s) and Buckle(s)",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "snap_hook_safety_latch",
+   "fieldtype": "Select",
+   "label": "Snap Hook Safety Latch",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "rivets_and_eyelets",
+   "fieldtype": "Select",
+   "label": "Rivets and Eyelets",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "lanyard_condition",
+   "fieldtype": "Select",
+   "label": "Lanyard Condition",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "body_pad",
+   "fieldtype": "Select",
+   "label": "Body Pad",
+   "options": "Good\nWorn\nReplace"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-09 16:24:37.574396",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Full body safety harness",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

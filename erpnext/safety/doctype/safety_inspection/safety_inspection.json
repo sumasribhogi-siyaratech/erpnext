@@ -1,0 +1,105 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-05 17:50:23.368719",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "document_number",
+  "revision_number",
+  "date",
+  "name_of_site",
+  "month",
+  "safety_member_name",
+  "safety_member_contact",
+  "template_name",
+  "inspection_form"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_number",
+   "fieldtype": "Data",
+   "label": "Document Number"
+  },
+  {
+   "fieldname": "revision_number",
+   "fieldtype": "Data",
+   "label": "Revision Number"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "name_of_site",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Name of Site"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Month",
+   "options": "Jan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec"
+  },
+  {
+   "fieldname": "safety_member_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Safety Member Name"
+  },
+  {
+   "fieldname": "safety_member_contact",
+   "fieldtype": "Data",
+   "label": "Safety Member Contact"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Link",
+   "label": "Template Name",
+   "options": "Safety Checklist Templates"
+  },
+  {
+   "fieldname": "inspection_form",
+   "fieldtype": "Table",
+   "label": "Inspection Form",
+   "options": "Safety Checklist Questions"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-08 15:07:45.062367",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Safety Inspection",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "name_of_site"
+}

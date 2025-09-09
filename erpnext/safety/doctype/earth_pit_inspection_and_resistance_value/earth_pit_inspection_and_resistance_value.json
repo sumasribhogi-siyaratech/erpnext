@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "EP.####",
+ "creation": "2025-09-09 12:05:48.355562",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "earth_pit_no",
+  "connected_to",
+  "earthing_type",
+  "resistance",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "earth_pit_no",
+   "fieldtype": "Data",
+   "label": "Earth Pit No"
+  },
+  {
+   "fieldname": "connected_to",
+   "fieldtype": "Data",
+   "label": "Connected To"
+  },
+  {
+   "fieldname": "earthing_type",
+   "fieldtype": "Select",
+   "label": "Earthing Type",
+   "options": "Plate\nPipe\nChemical\nMaintenance Free"
+  },
+  {
+   "fieldname": "resistance",
+   "fieldtype": "Float",
+   "label": "Resistance"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-09 12:10:53.637184",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Earth Pit Inspection and resistance value",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "earth_pit_no"
+}

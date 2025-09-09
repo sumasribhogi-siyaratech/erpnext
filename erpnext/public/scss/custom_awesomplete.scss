@@ -1,0 +1,23 @@
+// Override the Awesomplete dropdown border and background
+.awesomplete > [role="listbox"] {
+    border: 2px solid #5cb85c; // Custom border color
+    background-color: #f9f9f9; // Custom background color
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); // A more prominent shadow
+}
+
+// Override the style for the selected item
+.awesomplete > [role="listbox"] > [aria-selected="true"] {
+    background-color: #5cb85c; // Custom green background for selected items
+    color: white; // White text for better contrast
+}
+
+// Change the font style and padding for list items
+.awesomplete > [role="listbox"] > li {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+// Target the input element inside the .awesomplete container
+.awesomplete > input {
+  background-color: #f0f8ff !important; // A light blue color
+}

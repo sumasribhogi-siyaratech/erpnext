@@ -1,0 +1,185 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-09 14:52:29.276945",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "certificate_number",
+  "date",
+  "working_since",
+  "job_profile",
+  "name1",
+  "relationship_son_or_daughter_or_wife_of",
+  "photo",
+  "identification_marks",
+  "aadhaar_number",
+  "father_name",
+  "sex",
+  "residence",
+  "date_of_birth",
+  "age",
+  "employment",
+  "fitness_status",
+  "physical_fitness_declaration",
+  "medical_advice",
+  "reason_for_refusal_or_revocation",
+  "worker_signature",
+  "medical_inspector_signature",
+  "seal",
+  "disability_details",
+  "functional_or_productive_abilities"
+ ],
+ "fields": [
+  {
+   "fieldname": "physical_fitness_declaration",
+   "fieldtype": "HTML",
+   "label": "Physical Fitness Declaration"
+  },
+  {
+   "fieldname": "certificate_number",
+   "fieldtype": "Data",
+   "label": "Certificate Number"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "working_since",
+   "fieldtype": "Date",
+   "label": "Working Since"
+  },
+  {
+   "fieldname": "job_profile",
+   "fieldtype": "Data",
+   "label": "Job Profile"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "relationship_son_or_daughter_or_wife_of",
+   "fieldtype": "Data",
+   "label": "Relationship (Son or Daughter or Wife of)"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "identification_marks",
+   "fieldtype": "Data",
+   "label": "Identification Marks"
+  },
+  {
+   "fieldname": "aadhaar_number",
+   "fieldtype": "Data",
+   "label": "Aadhaar Number"
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "label": "Father Name"
+  },
+  {
+   "fieldname": "sex",
+   "fieldtype": "Select",
+   "label": "Sex",
+   "options": "Male\nFemale"
+  },
+  {
+   "fieldname": "residence",
+   "fieldtype": "Small Text",
+   "label": "Residence"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "medical_advice",
+   "fieldtype": "Small Text",
+   "label": "Medical Advice"
+  },
+  {
+   "fieldname": "reason_for_refusal_or_revocation",
+   "fieldtype": "Small Text",
+   "label": "Reason for Refusal or Revocation"
+  },
+  {
+   "fieldname": "worker_signature",
+   "fieldtype": "Attach Image",
+   "label": "Worker Signature"
+  },
+  {
+   "fieldname": "medical_inspector_signature",
+   "fieldtype": "Attach",
+   "label": "Medical Inspector Signature"
+  },
+  {
+   "fieldname": "seal",
+   "fieldtype": "Attach",
+   "label": "Seal"
+  },
+  {
+   "fieldname": "disability_details",
+   "fieldtype": "Small Text",
+   "label": "Disability Details"
+  },
+  {
+   "fieldname": "functional_or_productive_abilities",
+   "fieldtype": "Small Text",
+   "label": "Functional or Productive Abilities"
+  },
+  {
+   "fieldname": "employment",
+   "fieldtype": "Data",
+   "label": "Employment"
+  },
+  {
+   "fieldname": "fitness_status",
+   "fieldtype": "Select",
+   "label": "Fitness Status",
+   "options": "Fit\nUnfit"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-09 19:22:31.386412",
+ "modified_by": "Administrator",
+ "module": "Safety",
+ "name": "Medical Form",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "name1"
+}
